@@ -1,0 +1,21 @@
+IMAGES DU SITE — NEXT BEAUTY
+=============================
+
+Le site utilise UN SEUL produit : Le Coffret Next Beauty.
+
+Fichiers utilises :
+
+  pack.jpg          -> visuel principal du coffret (16:9)
+                       accueil + fiche produit + boutique
+  pack-detail.jpg   -> gros plan sur le coffret ouvert
+                       section "Notre histoire" + bas de fiche produit
+  pack-square.jpg   -> vignette carree utilisee dans le panier
+
+  logo-mark-light.png -> embleme NB argente (en-tete + pied de page)
+  logo-mark.png       -> embleme NB rose (version d'origine, non utilisee)
+  logo.png            -> logo complet rose (non utilise sur le site)
+  favicon-*.png       -> icones d'onglet
+
+Pour changer le visuel du produit : remplacez pack.jpg (garder le meme nom
+et un format 16:9), puis regenerez si besoin pack-detail.jpg et
+pack-square.jpg a partir de la nouvelle image.
